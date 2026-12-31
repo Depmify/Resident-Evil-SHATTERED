@@ -15,9 +15,11 @@ Starting with v0.1.7, SHATTERED supports essentially **any existing PC version o
 Unsupported versions currently include:
 
 - PlayStation / PSX releases
-- Director's Cut
+- PlayStation Director's Cut
 - DualShock Edition
 - Any other non-PC release
+
+Director's Cut Arrange Mode is a SHATTERED v0.2 game option that uses the same Resident Evil 1 PC data as the other modes.
 
 Reports using unsupported versions may be closed or deferred until those versions are officially supported.
 
@@ -41,7 +43,7 @@ RESIDENT EVIL SHATTERED/
 
 ## Setup Steps
 
-1. Download the latest SHATTERED release from the [Releases](https://github.com/Depmify/Resident-Evil-SHATTERED/releases) page.
+1. Download the Windows ZIP from the [latest SHATTERED release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/latest).
 2. Extract the release into a dedicated folder, for example `RESIDENT EVIL SHATTERED`.
 3. Start `Launcher.exe`.
 4. In the **LAUNCH** tab, select your Resident Evil 1 PC installation folder (GOG, Steam, Sourcenext, or another PC version).
@@ -55,12 +57,11 @@ RESIDENT EVIL SHATTERED/
 
 SplitScreen supports two players on one PC.
 
-Online sessions support up to **four players**:
+- **Online campaign (two survivors)** supports the complete story from beginning to end.
+- **Online campaign (three or four survivors)** is experimental.
+- **Survival (up to six players)** is available under **MULTIPLAYER** in v0.2.
 
-- **Two players:** the complete campaign can be played online from beginning to end.
-- **Three or four players (experimental):** the campaign can be played up to the laboratories, but it **cannot be completed yet**. Expect bugs and synchronization issues.
-
-See the [v0.1.10 release notes](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.1.10) for the current release details.
+See the [changelog](CHANGELOG.md) for details by version.
 
 Online and LAN rounds include radio voice chat: hold the push-to-talk button to speak.
 
@@ -73,6 +74,8 @@ The launcher expects `SHATTERED.exe` to be next to it in the release folder. Its
 - **LAUNCH**: your Resident Evil 1 PC data folder, display options, the inventory style for each player, and **START GAME**.
 - **CONTROLS**: keyboard, mouse and gamepad bindings for each player.
 - **SUPPORT**: a link to support the project.
+
+In v0.2, use **AUDIO** in the **LAUNCH** tab to choose **Automatic**, **XAudio2**, or **Legacy (WinMM)**. Use **CHECK UPDATES** at the bottom of the launcher to look for a new build.
 
 Starting `SHATTERED.exe` directly uses the same saved settings.
 
@@ -116,7 +119,7 @@ When opening an issue, include:
 - Steps to reproduce
 - Screenshots, video, or logs when available
 
-Issues in three- or four-player online sessions are welcome, but keep in mind that this mode is experimental and cannot reach the ending yet.
+For multiplayer reports, include the mode and the number of survivors and playable Tyrants in the room.
 
 Issue reports using unsupported game versions will not be prioritized until those versions are officially supported.
 

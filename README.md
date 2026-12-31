@@ -4,34 +4,38 @@
 
 This public repository is used for public releases, screenshots, installation notes, issue tracking, and community-facing documentation. The active source code, internal tools, and development assets are maintained privately.
 
+## What's New in v0.2
+
+Survive enemy waves with up to six players, manage your money between rounds, and face Nemesis in the final encounter.
+
+<p align="center">
+  <img src="docs/assets/online-survival.webp" width="820" alt="Online Survival combat in the mansion entrance hall during wave six">
+</p>
+
+- Play as a Tyrant in Harassment Mode.
+- Try Director's Cut Arrange Mode in Classic, Harassment, and Shattered.
+- Use the multiplayer inventory and explore the redesigned New Game, Multiplayer, and Options menus.
+- Choose between two audio engines and check for game updates from the launcher.
+
+See the [full changelog](CHANGELOG.md) for new enemies, weapons, character appearances, and fixes.
+
 ## Screenshots
 
-| Launcher | Game Settings | Online |
-| --- | --- | --- |
-| <img src="docs/assets/launcher-launch.png" width="216" alt="Resident Evil: Shattered launcher"> | <img src="docs/assets/game-settings.png" width="300" alt="Resident Evil: Shattered game settings"> | <img src="docs/assets/online-1.webp" width="300" alt="Resident Evil: Shattered online co-op with four players"> |
+| Options | Launcher |
+| --- | --- |
+| <img src="docs/assets/game-settings.png" width="380" alt="Redesigned Options menu with Display, Audio, Controls, and Online tabs"> | <img src="docs/assets/launcher-launch.png" width="216" alt="Shattered launcher with audio selection and Check Updates"> |
 
 <p align="center">
   <img src="docs/assets/splitscreen-gameplay.png" width="820" alt="Resident Evil: Shattered split-screen gameplay">
 </p>
 
-<p align="center">
-  <strong>v0.1.10 fixes an online crash and a lobby issue on top of v0.1.9's radio voice chat, redesigned lobby and Resident Evil 2 inventory style.</strong><br>
-  Play together online or through SplitScreen.
-</p>
+## Co-op
 
-## Project Status
-
-SHATTERED **v0.1.10** is the latest public release.
-
-SHATTERED v0.1.10 is an emergency update: it fixes a crash in online games when reaching the room where Forest lies, and a lobby problem that could leave a round stuck when a player had not chosen a character. It builds on v0.1.9, which added radio voice chat, a redesigned online lobby, a Resident Evil 2 inventory style and fully customizable controls. SHATTERED works with the GOG, Steam, and Sourcenext versions of Resident Evil 1, and essentially any existing PC version is supported. Online sessions can hold up to four players.
-
-> **Three or four players is experimental.** With more than two players online, the campaign can be played up to the laboratories but cannot be completed yet. Two-player online co-op still covers the complete campaign.
+Play the complete campaign with two players online, or play together in SplitScreen on one PC. Online campaign sessions with three or four survivors are experimental. Survival supports up to six players online.
 
 ## Downloads
 
-Download **v0.1.10** from the [GitHub release page](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.1.10).
-
-Cooperative play is available online and through **SplitScreen**. Two-player online co-op supports the complete campaign; three- and four-player online sessions are experimental.
+Download the current public build, **v0.2**, from the [GitHub release page](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.2).
 
 > No original Resident Evil game assets are included in this repository or in public releases.
 
@@ -76,6 +80,6 @@ This project does not distribute original game assets, copyrighted data files, o
 
 - [Website](https://depmify.github.io/Resident-Evil-SHATTERED/)
 - [Installation Guide](INSTALL.md)
-- [v0.1.10 Release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.1.10)
+- [v0.2 Release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.2)
 - [All Releases](https://github.com/Depmify/Resident-Evil-SHATTERED/releases)
 - [Issues](https://github.com/Depmify/Resident-Evil-SHATTERED/issues)

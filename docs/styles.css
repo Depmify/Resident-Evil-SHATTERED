@@ -442,6 +442,7 @@ main { width: min(944px, 100% - 16px); margin: 0 auto; padding-bottom: 28px; }
 
 /* Modes */
 .modes-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.mode-survival { grid-column: 1 / -1; }
 .mode { display: grid; grid-template-rows: auto auto auto 1fr; gap: 6px; padding-bottom: 8px; }
 .mode p { padding: 0 5px; color: var(--light); }
 .mode .cond { height: 13px; width: auto; margin-left: 5px; }

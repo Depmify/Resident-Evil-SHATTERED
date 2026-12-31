@@ -151,9 +151,16 @@ function showLatest(latest) {
 }
 
 // CHANGELOG.md: "## vX.Y.Z — Title", a summary paragraph, then "### ..." sections.
-// Bullets under a "Fixes" heading are fixes, under "What's New"/"What's Changed" are
-// new; anything else (other headings, paragraphs after a list) becomes a note.
+// Fix headings and feature categories classify their bullets. Other headings and
+// paragraphs after a list become notes.
 const NEW_ICONS = ["handgun", "shotgun", "magnum", "knife", "spray2"];
+const FEATURE_SECTIONS = new Set([
+  "characters & enemies",
+  "weapons & items",
+  "gameplay & controls",
+  "engine & technical improvements",
+  "user interface",
+]);
 
 function plain(text) {
   return text
@@ -181,7 +188,10 @@ function parseChangelog(md) {
     if (!current || /^#\s/.test(line)) continue;
     const heading = /^###\s+(.*)$/.exec(line);
     if (heading) {
-      kind = /fix/i.test(heading[1]) ? "fix" : /new|changed|added/i.test(heading[1]) ? "new" : "note";
+      const section = heading[1].toLowerCase();
+      if (section.includes("fix")) kind = "fix";
+      else if (/new|changed|added/.test(section) || FEATURE_SECTIONS.has(section)) kind = "new";
+      else kind = "note";
       continue;
     }
     const bullet = /^[-*+]\s+(.*)$/.exec(line) || /^\d+\.\s+(.*)$/.exec(line);
