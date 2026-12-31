@@ -4,6 +4,10 @@
 
 This public repository is used for public releases, screenshots, installation notes, issue tracking, and community-facing documentation. The active source code, internal tools, and development assets are maintained privately.
 
+**v0.2.1 hotfix**
+
+Restores access to Arrange Mode and inventory style selection, and fixes connection issues when many enemies are active in Survival.
+
 ## What's New in v0.2
 
 Survive enemy waves with up to six players, manage your money between rounds, and face Nemesis in the final encounter.
@@ -35,7 +39,7 @@ Play the complete campaign with two players online, or play together in SplitScr
 
 ## Downloads
 
-Download the current public build, **v0.2**, from the [GitHub release page](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.2).
+Download the Windows ZIP from the [latest public release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/latest).
 
 > No original Resident Evil game assets are included in this repository or in public releases.
 
@@ -80,6 +84,6 @@ This project does not distribute original game assets, copyrighted data files, o
 
 - [Website](https://depmify.github.io/Resident-Evil-SHATTERED/)
 - [Installation Guide](INSTALL.md)
-- [v0.2 Release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/tag/v0.2)
+- [Latest Release](https://github.com/Depmify/Resident-Evil-SHATTERED/releases/latest)
 - [All Releases](https://github.com/Depmify/Resident-Evil-SHATTERED/releases)
 - [Issues](https://github.com/Depmify/Resident-Evil-SHATTERED/issues)
