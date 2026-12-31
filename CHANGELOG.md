@@ -1,5 +1,50 @@
 # RESIDENT EVIL: SHATTERED
 
+## v0.2 — Survival Mode & Multiplayer Update
+
+Following approximately seven weeks of development and extensive testing, Version 0.2 introduces new game modes, expanded multiplayer functionality, additional content, technical improvements, and numerous quality-of-life changes.
+
+### New Game Modes & Features
+
+- **Survival Mode:** Survive waves of enemies with up to six players, manage your finances between waves, and face Nemesis in the final encounter.
+- Added playable Tyrants to Harassment Mode.
+- Added Director's Cut Arrange Mode to Classic, Harassment, and Shattered.
+- Implemented the multiplayer inventory system.
+
+### Characters & Enemies
+
+- Added Gwen, Yun, Claire, Leon, and Wesker as official character appearances.
+- Added Man Spider.
+- Added Chimera.
+- Added Hunter Beta, featuring the Hunter Alpha appearance.
+- Revised Classic Zombie behavior to more closely resemble its original RE1 counterpart.
+
+### Weapons & Items
+
+- **New weapons:** Beretta M93R (RE2 Prototype), SPAS-12, and H&K MC51 Rifle.
+- **Reworked weapon models:** Remington Shotgun, Beretta variants, M4A1, Magnum, and STI Eagle.
+- Added dedicated pickup models for additional items.
+
+### Gameplay & Controls
+
+- Improved analog movement.
+- Improved mouse-based gameplay and controls.
+
+### Engine & Technical Improvements
+
+- Added two selectable audio engines, accessible through the launcher.
+- Transferred the update system from the game to the launcher.
+- Implemented frame interpolation for frame rates above 30 FPS.
+
+### User Interface
+
+- Redesigned the New Game, Multiplayer, and Options menus.
+
+### Bug Fixes & Stability
+
+- Fixed known single-player progression locks.
+- Addressed various bugs reported throughout development and testing.
+
 ## v0.1.10
 
 SHATTERED v0.1.10 is an emergency update. It fixes a crash in online games when reaching the room where Forest lies, and a lobby problem that could leave a round stuck when a player had not chosen a character.
