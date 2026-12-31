@@ -1,5 +1,18 @@
 # RESIDENT EVIL: SHATTERED
 
+## v0.2.1 — Hotfix
+
+Version 0.2.1 addresses several issues reported after the release of Version 0.2. The most significant fixes are listed below.
+
+### Bug Fixes & Stability
+
+- Restored access to **Director’s Cut Arrange Mode** in both single-player and multiplayer.
+- Restored inventory style selection, including the **Silent Hill 4** style.
+- Fixed an issue that caused **Resident Evil 2 RPD** backgrounds to appear in Mansion rooms.
+- Fixed a crash when selecting **Room Jump** in the Cheat Menu.
+- Restored access to the new official character appearances introduced in Version 0.2.
+- Fixed major connection issues in **Survival Mode** when many enemies were active at once.
+
 ## v0.2 — Survival Mode & Multiplayer Update
 
 Following approximately seven weeks of development and extensive testing, Version 0.2 introduces new game modes, expanded multiplayer functionality, additional content, technical improvements, and numerous quality-of-life changes.
