@@ -6,7 +6,7 @@ This public repository is used for public releases, screenshots, installation no
 
 **v0.2.1 hotfix**
 
-Restores access to Arrange Mode and inventory style selection, and fixes connection issues when many enemies are active in Survival.
+Restores access to Arrange Mode and fixes connection issues when many enemies are active in Survival.
 
 ## What's New in v0.2
 
