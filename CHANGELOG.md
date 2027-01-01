@@ -7,7 +7,6 @@ Version 0.2.1 addresses several issues reported after the release of Version 0.2
 ### Bug Fixes & Stability
 
 - Restored access to **Director’s Cut Arrange Mode** in both single-player and multiplayer.
-- Restored inventory style selection, including the **Silent Hill 4** style.
 - Fixed an issue that caused **Resident Evil 2 RPD** backgrounds to appear in Mansion rooms.
 - Fixed a crash when selecting **Room Jump** in the Cheat Menu.
 - Restored access to the new official character appearances introduced in Version 0.2.
