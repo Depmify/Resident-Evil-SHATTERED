@@ -1,5 +1,43 @@
 # RESIDENT EVIL: SHATTERED
 
+## v0.2.2
+
+Version 0.2.2 introduces new aiming mechanics, expanded character customization, weapon balance adjustments, multiplayer improvements, and a significant upgrade to the online server infrastructure.
+
+### Gameplay & Controls
+
+- Introduced movement while aiming, available exclusively under **Shattered gameplay rules**.
+  - Hold **L1/LB** while aiming to move without lowering your weapon.
+  - Target switching has been reassigned to **AIM + TRIANGLE/Y**.
+- Revised auto-aim and target switching behavior to more closely resemble Resident Evil 2.
+
+### Characters & Appearances
+
+Added nine official character appearances:
+
+- **Barry:** Resident Evil 3 Barry, Brad Vickers, and Enrico Marini.
+- **Jill:** Edward Dewey, Forest Speyer, and Sega Saturn Jill.
+- **Rebecca:** Joseph Frost and Kenneth Sullivan.
+- **Chris:** Kevin Ryman, RE2 Chris, Sega Saturn Outfit.
+
+### Weapons & Balance
+
+- Added the **H&K MP5**, available from the Survival Mode Trader for $400.
+- Increased the Marksman Beretta price from $400 to $500.
+- Corrected the H&K MC51 inventory sprite.
+- Fixed an issue that caused shotgun hits to register incorrectly at longer distances.
+
+### Multiplayer Improvements
+
+- Updated the multiplayer inventory to display up to five allied inventories simultaneously.
+- Addressed several issues affecting the online inventory system.
+- Fixed issues when joining an ongoing Survival Mode session. Players can now seamlessly leave and rejoin active Survival games.
+
+### Online Infrastructure
+
+- Migrated the online server infrastructure to a more powerful hosting service, providing significantly improved server performance.
+- Restored the **European server region**, improving connectivity and reducing latency for European players.
+
 ## v0.2.1 — Hotfix
 
 Version 0.2.1 addresses several issues reported after the release of Version 0.2. The most significant fixes are listed below.
